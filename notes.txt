@@ -1,0 +1,24 @@
+npx create-react-app transit makes the stuff
+npm start runs the app
+in src there is app that uh change to do app
+
+things i can do 
+Components: Kind of like classes/building blocks
+export default function is the function that gets run when u run it
+export default teaches u how to do the modules.
+return the markup that makes the shit.
+camelcase a lot of the html properties
+curly braces are kinda like escapes
+can pass props to components via said javascript; props are passed in json format.
+can conditional rendering and return null to not show the things (but dont do this just exclude it i nthe logic)
+
+also have conditional operator
+return (
+  <li className="item">
+    {isPacked ? name + ' ✅' : name}
+  </li>
+);
+
+lowk a ton of way to do these things so uh yeah 
+
+random stuff might randomly log twice bc react is just built like that.
